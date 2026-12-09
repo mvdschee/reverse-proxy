@@ -1,9 +1,7 @@
 use crate::newtype;
 
 // --- SAFEPATH ---
-newtype!(
-   SafePath(String)
-);
+newtype!(SafePath(String));
 
 impl From<String> for SafePath {
 	fn from(s: String) -> Self {

@@ -23,10 +23,7 @@ pub struct Record {
 }
 
 // --- Challenge Prefix (ex: _acme-challenge.) ---
-newtype!(
-   ChallengePrefix(String),
-   derive(Deserialize)
-);
+newtype!(ChallengePrefix(String), derive(Deserialize));
 
 impl From<String> for ChallengePrefix {
 	fn from(s: String) -> Self {

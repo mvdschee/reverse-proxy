@@ -29,9 +29,7 @@ pub struct ProxyConfig {
 }
 
 // --- PROXY TLS ---
-newtype!(
-   ProxyTls(bool)
-);
+newtype!(ProxyTls(bool));
 
 impl From<bool> for ProxyTls {
 	fn from(s: bool) -> Self {
@@ -40,9 +38,7 @@ impl From<bool> for ProxyTls {
 }
 
 // --- HTTP(S) PORT ---
-newtype!(
-   ProxyPort(u16)
-);
+newtype!(ProxyPort(u16));
 
 impl From<u16> for ProxyPort {
 	fn from(s: u16) -> Self {
@@ -51,9 +47,7 @@ impl From<u16> for ProxyPort {
 }
 
 // --- PROXY INPUT ADDRESS ---
-newtype!(
-   ProxyInputAddress(String)
-);
+newtype!(ProxyInputAddress(String));
 
 impl From<String> for ProxyInputAddress {
 	fn from(s: String) -> Self {

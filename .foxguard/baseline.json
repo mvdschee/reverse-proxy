@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "fingerprint": "dad9d17fa53e6242d6741fa3d47ef167f726af8e070bf06a2ec8f387ab9009e9",
+      "fingerprint": "65d6fc88a6a2d8b0cd1ea8dd438e238cb7902ee467bd4bad36440208743fd7b9",
       "rule_id": "bash/taint-path-traversal",
-      "file": "bench/run.sh",
+      "file": "scripts/bench/run.sh",
       "line": 29
     },
     {
-      "fingerprint": "b9ccc06a1b83c2a7489fb22ad344387d15cdfa79027032957acb952ae3ddebde",
+      "fingerprint": "d402e022ba3f5e8db6ad7a44d02acb5199154fa299fafba90a64be3d0486204f",
       "rule_id": "bash/taint-path-traversal",
-      "file": "bench/run.sh",
+      "file": "scripts/bench/run.sh",
       "line": 40
     }
   ]

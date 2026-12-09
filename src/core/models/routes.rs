@@ -14,10 +14,7 @@ pub struct Route {
 }
 
 // --- HOST ---
-newtype!(
-   Host(String),
-   derive(Deserialize, Hash, Eq)
-);
+newtype!(Host(String), derive(Deserialize, Hash, Eq));
 
 impl From<String> for Host {
 	fn from(s: String) -> Self {
@@ -32,10 +29,7 @@ impl std::borrow::Borrow<str> for Host {
 }
 
 // --- UPSTREAM ---
-newtype!(
-   Upstream(String),
-   derive(Deserialize)
-);
+newtype!(Upstream(String), derive(Deserialize));
 
 impl From<String> for Upstream {
 	fn from(s: String) -> Self {
