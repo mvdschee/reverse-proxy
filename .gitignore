@@ -5,3 +5,6 @@ target/
 
 # used to locally test with real email (acme don't allow fake email)
 example/local.toml
+
+# local scratch and test scripts
+.local/

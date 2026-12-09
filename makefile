@@ -12,6 +12,11 @@ check:
 	cargo fmt --check
 	foxguard --config .foxguard.yml
 
+# boots the proxy against a local upstream and hammers the boring TLS
+# handshake path; run after touching boring/boring-sys/pingora
+tls-smoke:
+	./scripts/tls-smoke.sh
+
 # tags the version in Cargo.toml and pushes it, which starts release.yml
 VERSION := $(shell sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
 
